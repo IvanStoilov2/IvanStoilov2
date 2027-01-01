@@ -1,11 +1,27 @@
-- 👋 Hi, I’m @IvanStoilov2
-- 👀 I’m interested in programming, automobiles and electronics.
-- 🌱 I’m currently learning Computer and Software Engineering at Technical University of Sofia.
-- 💞️ I’m looking to collaborate on programming projects.
-- 📫 How to reach me:
-- via e-mail: ivan_stoilov2@icloud.com
+# 👋 Hi, I'm Ivan Stoilov
 
-<!---
-Vankata1967/Vankata1967 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## 🎓 Education
+- **Bachelor's Degree** in Computer and Software Engineering – Technical University of Sofia (2025).
+- **Master's Degree** in Management and Business Information Systems – Technical University of Sofia (2026).
+
+## 💼 Professional Experience
+- **Software Integration Engineer II** at **Visteon Electronics Bulgaria EOOD** (August 2023 – Present).
+
+## 🛠️ Key Skills
+- Jenkins
+- Git Repository Maintenance
+- GitLab & GitHub
+- JIRA Project Management
+- Python Automation Scripting
+- Advanced AI Usage & Prompt Engineering
+
+## 👀 Interests
+- Programming
+- Automobiles
+- Electronics
+
+## 🤝 Collaboration
+- I'm looking to collaborate on interesting programming and software engineering projects.
+
+## 📫 Contact
+- **E-mail:** ivan_stoilov2@icloud.com
